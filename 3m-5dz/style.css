@@ -1,0 +1,82 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+h1 {
+  text-align: center;
+  margin-top: 100px;
+}
+
+.time-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  column-gap: 50px;
+  margin-top: 50px;
+}
+
+.time-item {
+  text-align: center;
+}
+
+.time-item h2 {
+  font-size: 35px;
+}
+
+.time-item span {
+  font-size: 22px;
+}
+
+.birthday {
+  display: none;
+}
+
+#happy {
+  text-align: center;
+  margin-top: 50px;
+  font-size: 48px;
+  color: rgb(255, 182, 24);
+}
+
+.stick {
+  margin-top: 55px;
+  text-align: center;
+}
+
+.emoti {
+  width: 100px;
+  margin-left: 75px;
+  animation: jump 0.7s infinite alternate;
+}
+
+.emoti:nth-child(2) {
+  animation-delay: 0.3s;
+}
+.emoti:nth-child(3) {
+  animation-delay: 0.5s;
+}
+.emoti:nth-child(4) {
+  animation-delay: 0.7s;
+}
+
+.wish {
+  margin-top: 25px;
+  font-size: 42px;
+  text-align: center;
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+@keyframes jump {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-60px);
+  }
+}
